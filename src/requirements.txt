@@ -1,5 +1,4 @@
-anthropic
+ollama
 streamlit
 pydantic
-python-dotenv
 pytest

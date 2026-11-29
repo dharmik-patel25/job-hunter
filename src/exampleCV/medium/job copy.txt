@@ -1,0 +1,3 @@
+Junior Python Developer.
+Required: Python, REST APIs, SQL, Git, testing.
+Nice to have: Docker.
