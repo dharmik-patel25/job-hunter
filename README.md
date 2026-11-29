@@ -1,1 +1,64 @@
 # job-hunter
+
+A CV and job checker which you can paste in your CV and a job description, and see how well they match. It runs on a local model through [Ollama](https://ollama.com), so your CV isn't sent to a hosted AI service.
+
+For each pair you get:
+
+- a match score from 0 to 100
+- skills the job asks for that your CV shows
+- skills the job asks for that your CV doesn't show
+- suggested rewrites of your CV bullet points
+- a short summary
+
+## Setup
+
+You need Python 3.9 or newer and Ollama installed and running.
+
+```bash
+python -m venv .venv
+pip install -r src/requirements.txt
+ollama pull llama3.2
+```
+
+## Run
+
+```bash
+streamlit run src/app.py
+```
+
+The [examples/](examples/) folder has strong, medium and weak CVs to paste in.
+
+```bash
+OLLAMA_MODEL=<model-name> streamlit run src/app.py
+```
+
+## Tests
+
+```bash
+pytest
+```
+
+The tests use a fake model, so Ollama doesn't need to be running. They check the code around the model, not how good its answers are.
+
+## How it works
+
+1. The CV and job description are sent to the model with [the system prompt](prompts/system_prompt.txt).
+2. Ollama is asked to reply in a fixed JSON shape.
+3. The reply is validated with Pydantic. If it's invalid, the model is shown the error and gets one more try.
+
+| File | What it does |
+| --- | --- |
+| [src/app.py](src/app.py) | Streamlit page |
+| [src/job_analyser.py](src/job_analyser.py) | Model call, validation and retry |
+| [src/tests/test_analyser.py](src/tests/test_analyser.py) | Tests |
+
+## Limitations
+
+- The score is the model's judgement, not a measured or calibrated number.
+- The model can get skills wrong or make things up, even though the prompt tells it not to. Check every suggested bullet before using it.
+- Very long inputs may be cut off by the model's context window without any warning.
+- The prompt tells the model to ignore instructions inside the CV or job description, but that isn't a guarantee.
+
+## License
+
+[MIT](LICENSE)

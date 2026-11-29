@@ -1,14 +1,16 @@
-
-#uses 2 buttons
+# The web page: paste in a CV and a job description, press the button,
+# and see how well they match. The real work happens in job_analyser.py.
 import streamlit as st
 
 from job_analyser import analyse
 
-st.title("CV to Job Matcher")
+st.title("CV and Job Checker")
 cv = st.text_area("Your CV", height=250)
 job = st.text_area("Job description", height=250)
 
 if st.button("Analyse"):
+    # Show expected problems (empty box, model not running) as a message
+    # on the page rather than a stack trace.
     try:
         with st.spinner("Analysing... this can take a while on a laptop"):
             result = analyse(cv, job)
