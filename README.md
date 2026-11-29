@@ -21,10 +21,8 @@ ollama pull llama3.2
 ```
 
 ## Run
-
-```bash
 streamlit run src/app.py
-```
+
 
 The [examples/](examples/) folder has strong, medium and weak CVs to paste in.
 
