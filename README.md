@@ -52,6 +52,12 @@ The tests use a fake model, so Ollama doesn't need to be running. They check the
 | [src/job_analyser.py](src/job_analyser.py) | Model call, validation and retry |
 | [src/tests/test_analyser.py](src/tests/test_analyser.py) | Tests |
 
+## Why a local model (Ollama)?
+- **Privacy:** a CV is personal data, so nothing leaves your machine.
+- **Cost:** no API key or billing, so anyone can run it for free.
+- **Trade-off:** a small local model is less accurate than a large hosted one,
+  so the output is schema-constrained, validated, and the limitations are listed below.
+
 ## Limitations
 
 - The score is the model's judgement, not a measured or calibrated number.
