@@ -1,3 +1,0 @@
-Andrew Turner. Data Analyst.
-1 year building Python REST APIs and knows SQL. Writes pytest tests.
-Uses Git and Docker.

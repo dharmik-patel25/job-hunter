@@ -62,5 +62,5 @@ def test_empty_input(cv, job):
 
 @pytest.mark.parametrize("error", [ConnectionError(), ResponseError("model not found")])
 def test_ollama_errors(error):
-    with pytest.raises(RuntimeError, match="Ollama"):
+    with pytest.raises(RuntimeError, match="AI"):
         analyse("cv", "job", chat_fn=FakeChat([error]))

@@ -1,0 +1,3 @@
+Andrew Turner. Data Analyst.
+4 years writing Python and knows SQL reports. Writes pytest tests.
+Uses Excel and Visual Studio Code.
