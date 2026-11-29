@@ -1,8 +1,8 @@
 # job-hunter
 
-<img width="860" height="731" alt="image" src="https://github.com/user-attachments/assets/2a34f088-4957-42f7-b970-0d09cfc545e7" />
+<img width="560" height="331" alt="image" src="https://github.com/user-attachments/assets/2a34f088-4957-42f7-b970-0d09cfc545e7" />
 
-<img width="778" height="835" alt="image" src="https://github.com/user-attachments/assets/cb821422-1820-4630-8fb4-30c770be1066" />
+<img width="478" height="535" alt="image" src="https://github.com/user-attachments/assets/cb821422-1820-4630-8fb4-30c770be1066" />
 
 
 
