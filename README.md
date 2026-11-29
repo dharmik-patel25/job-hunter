@@ -1,5 +1,11 @@
 # job-hunter
 
+<img width="860" height="731" alt="image" src="https://github.com/user-attachments/assets/2a34f088-4957-42f7-b970-0d09cfc545e7" />
+
+<img width="778" height="835" alt="image" src="https://github.com/user-attachments/assets/cb821422-1820-4630-8fb4-30c770be1066" />
+
+
+
 A CV and job checker which you can paste in your CV and a job description, and see how well they match. It runs on a local model through [Ollama](https://ollama.com), so your CV isn't sent to a hosted AI service.
 
 For each pair you get:
@@ -10,8 +16,15 @@ For each pair you get:
 - suggested rewrites of your CV bullet points
 - a short summary
 
-## Setup
+## Technologies
+- Python
+- Streamlit
+- Ollama
+- pytest
+- Pydantic
 
+## Setup
+I have ran this on Windows. 
 You need Python 3.9 or newer and Ollama installed and running.
 
 ```bash
